@@ -16,7 +16,7 @@ permalink: /teaching/
 
 - Data Analysis 2: Finding Patterns with Regressions - Business Analytics track (Fall 2025, Central European University)
 
-- Econometrics I (Fall 2021, Fall 2022, Fall 2024, Spring 2026, Vienna University of Economics and Business)
+- Econometrics I (Fall 2021, Fall 2022, Fall 2024, Fall 2025, Vienna University of Economics and Business)
 
 - Econometrics II (Fall 2023, Fall 2025, Vienna University of Economics and Business)
 
