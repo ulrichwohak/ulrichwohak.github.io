@@ -2,6 +2,7 @@
 layout: single
 title: Software
 permalink: /software/
+classes: software-page
 ---
 
 ## [BipartiteGMRF.jl](https://github.com/ulrichwohak/BipartiteGMRF.jl)
