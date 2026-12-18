@@ -14,7 +14,7 @@ author_profile: true
 
 I am a Postdoctoral Researcher in Economics at Central European University. My research examines how managerial behavior and firm dynamics shape macroeconomic outcomes. I am also interested in questions relating to empirical industrial organization, applied microeconometrics and unstructured (text) data.
 
-I am also a Visiting Lecturer at CEU and a founding member of [Little Differences](https://littledifferences.eu/).
+I am also a Visiting Lecturer at CEU and <span style="display: inline-block;">a founding member of <a href="https://littledifferences.eu/" style="outline-offset: 2px;"><img src="/assets/images/little-differences.svg" alt="Little Differences" style="width: 7.5em; vertical-align: -0.26em;" /></a>.</span>
 
 <br>
 
